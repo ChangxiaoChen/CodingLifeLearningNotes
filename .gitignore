@@ -1,0 +1,12 @@
+.idea/
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+*.nib
+*._*
+Profiles
+
+*.doctrees
+*.buildinfo
